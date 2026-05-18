@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1-Day Tech Talks Event</title>
+    <style id="main-style"></style> <!-- CSS will be injected here -->
+</head>
+<body>
+    <header>
+        <h1>1-Day Tech Talks Event</h1>
+    </header>
+    <main>
+        <section id="schedule-header">
+            <h2>Event Schedule</h2>
+            <div class="search-container">
+                <input type="text" id="category-search" placeholder="Search by category...">
+                <button id="clear-search">Clear</button>
+            </div>
+        </section>
+        <section id="schedule"></section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Tech Talks Event</p>
+    </footer>
+
+    <script id="talk-data-script"></script> <!-- Talk data will be injected here -->
+    <script id="main-script"></script> <!-- JavaScript logic will be injected here -->
+</body>
+</html>
